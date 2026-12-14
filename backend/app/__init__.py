@@ -1,0 +1,1 @@
+"""DocuLens FastAPI backend package."""
